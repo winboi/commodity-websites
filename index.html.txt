@@ -1,0 +1,75 @@
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Commodity Selling Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Online Commodity Market</h1>
+        <p>Buy Quality Agricultural Products</p>
+    </header>
+
+    <section class="commodities">
+        <h2>Available Commodities</h2>
+        <div class="items">
+            <div class="item">Maize</div>
+            <div class="item">Beans</div>
+            <div class="item">Rice</div>
+            <div class="item">Cassava</div>
+            <div class="item">Potatoes</div>
+        </div>
+    </section>
+
+    <section class="order-form">
+        <h2>Customer Information</h2>
+
+        <form>
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your full name" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter phone number" required>
+
+            <label>Address</label>
+            <textarea placeholder="Enter your address"></textarea>
+
+            <label>Select Commodity</label>
+            <select required>
+                <option value="">-- Select --</option>
+                <option>Maize</option>
+                <option>Beans</option>
+                <option>Rice</option>
+                <option>Cassava</option>
+                <option>Potatoes</option>
+            </select>
+
+            <label>Quantity (Kg)</label>
+            <input type="number" placeholder="Enter quantity" required>
+
+            <button type="submit">Submit Order</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Commodity Market | Rwanda</p>
+    </footer>
+
+</body>
+</html>
+
+
+
+
+
+
